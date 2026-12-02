@@ -1,0 +1,9 @@
+{
+  "id": "vim-im-switch-fcitx",
+  "name": "Vim IM Switch (fcitx5)",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Switch fcitx5 to English in Vim normal/visual mode and back to the previous IM in insert mode.",
+  "author": "local",
+  "isDesktopOnly": true
+}
