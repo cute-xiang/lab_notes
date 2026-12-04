@@ -2,5 +2,8 @@
   "theme": "system",
   "interfaceFontFamily": "JetBrainsMono Nerd Font",
   "showRibbon": true,
-  "cssTheme": "Things"
+  "cssTheme": "Things",
+  "enabledCssSnippets": [
+    "noctalia"
+  ]
 }
