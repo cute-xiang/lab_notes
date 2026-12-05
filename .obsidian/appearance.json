@@ -3,5 +3,7 @@
   "interfaceFontFamily": "JetBrainsMono Nerd Font",
   "showRibbon": true,
   "cssTheme": "Minimal",
-  "enabledCssSnippets": []
+  "enabledCssSnippets": [
+    "noctalia"
+  ]
 }
