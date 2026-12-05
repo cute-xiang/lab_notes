@@ -1,0 +1,3 @@
+- 中心法则:DNA$\rightarrow$mRNA$\rightarrow$Pro(基因表达量--表示这个基因表达两多少mRNA,芯片和测序侧的都是mRNA的多少,不是PRO)
+- Nrf2(基因名NFE2L2),是细胞"抗氧化总开关",Keap1是Nrf2的"刹车":正常情况下Keap1抓猪Nrf2.氧化应激时,nrf2进入细胞核,启动一堆抗氧化基因
+- BMD--骨密度 OP--骨质疏松 PBM--峰值骨量 绝经前/后分开:
