@@ -51,7 +51,7 @@
   /* Navigation */
   --nav-item-color:             #dde1e6;
   --nav-item-color-hover:       #f2f4f8;
-  --nav-item-color-active:      #161616;
+  --nav-item-color-active:      #33b1ff;
   --nav-item-background-hover:  #212121;
   --nav-item-background-active: rgba(51, 177, 255, 0.12);
   --nav-collapse-icon-color:    #636363;
@@ -199,7 +199,7 @@
   /* Navigation */
   --nav-item-color:             #393939;
   --nav-item-color-hover:       #161616;
-  --nav-item-color-active:      #f2f4f8;
+  --nav-item-color-active:      #0f62fe;
   --nav-item-background-hover:  #d1d7dd;
   --nav-item-background-active: rgba(15, 98, 254, 0.1);
   --nav-collapse-icon-color:    #525252;
