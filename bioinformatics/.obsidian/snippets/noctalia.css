@@ -157,12 +157,12 @@
   --background-modifier-border: #525252;
   --background-modifier-form-field: #edf0f4;
   --background-modifier-form-field-highlighted: #e7eaef;
-  --background-modifier-box-shadow: #ffffff;
+  --background-modifier-box-shadow: #000000;
   --background-modifier-success: rgba(15, 98, 254, 0.1);
   --background-modifier-error:  rgba(238, 83, 150, 0.1);
   --background-modifier-error-rgb: 238,83,150;
   --background-modifier-error-hover: rgba(238, 83, 150, 0.2);
-  --background-modifier-cover:  rgba(255, 255, 255, 0.4);
+  --background-modifier-cover:  rgba(0, 0, 0, 0.4);
 
   /* Text colors */
   --text-normal:                #161616;
